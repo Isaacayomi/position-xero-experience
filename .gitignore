@@ -1,0 +1,5 @@
+node_modules
+.next
+rea-analysis/
+*.log
+.DS_Store
